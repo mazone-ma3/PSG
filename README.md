@@ -16,3 +16,5 @@ MMLコンパイラ
 TONE
 
  トーンデータ簡易作成ツール
+
+PRJ_RAINのMSX2版、PRJ_YOKO1のMSX/MSX2版で使用。
